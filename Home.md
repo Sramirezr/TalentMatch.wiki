@@ -1,9 +1,9 @@
 # TalentMatch - Wiki
 
-Bienvenidos a la Wiki del proyecto **TalentMatch**, una aplicación de contratación de personal asistida por inteligencia artificial.
+Welcome to the Wiki for **TalentMatch**, a recruitment application enhanced by artificial intelligence.
 
-### 🔹 Contenido
+### 🔹 Contents
 
-- [Entregables](./Entregables)
-- [Reuniones](./Reuniones)
-- [Actividades de clase](./ActividadesClase)
+- [Deliverables](./Deliverables)
+- [Meetings](./Meetings)
+- [Class Activities](./ClassActivities)

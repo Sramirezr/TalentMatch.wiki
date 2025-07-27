@@ -1,0 +1,50 @@
+# 1. Introduction — Project Definition: TalentMatch
+
+## 1.1 Product Perspective
+
+TalentMatch is a standalone system within the recruitment process, but it can also be integrated with external systems such as job boards, enterprise platforms (ERP/CRM), and human resource management systems (HRM). Its main objective is to optimize recruitment using artificial intelligence to reduce bias in candidate selection.
+
+The system includes the following interfaces:
+
+- **a) System interfaces:** REST APIs that allow integration with external platforms.  
+- **b) User interfaces:** An intuitive web application with customized dashboards for recruiters and candidates.  
+- **c) Hardware interfaces:** Accessible from standard devices (PC, tablets, smartphones); no special hardware required.  
+- **d) Software interfaces:** Interaction with SQL databases, authentication systems (OAuth, JWT), and AI engines.  
+- **e) Communications interfaces:** Encrypted HTTPS communication, email notifications, and real-time messaging.  
+- **f) Memory:** Cloud storage required for user history, CVs, and AI results.  
+- **g) Operations:** 24/7 availability from any web browser with internet connection.  
+- **h) Site adaptation requirements:** Admin can customize logo, company name, and language.
+
+## 1.2 Product Functions
+
+TalentMatch will offer the following core functionalities:
+
+- User registration and authentication (recruiters and candidates)  
+- Job posting and management by companies  
+- CV upload and automatic analysis by candidates  
+- Smart evaluation of profiles using AI algorithms  
+- Bias-free filtering based on experience, education, and job-fit  
+- Dashboard to view statistics and track recruitment processes
+
+## 1.3 User Characteristics
+
+TalentMatch users are divided into two main profiles:
+
+- **Recruiters:** HR professionals, admins, or managers with basic technical knowledge to use a web-based system  
+- **Candidates:** Individuals with various education levels and job experience. They are expected to have basic digital skills to upload documents and use a simple interface  
+
+The platform prioritizes accessibility and usability, with clear visual elements and intuitive navigation.
+
+## 1.4 Limitations
+
+- **a) Regulatory policies:** The system must comply with data protection laws (e.g., GDPR, Habeas Data)  
+- **b) Hardware limitations:** Not recommended for outdated mobile devices or browsers  
+- **c) Interfaces with other applications:** Initial version does not include automatic integration with external platforms (but it is scalable)  
+- **d) Parallel operation:** No expected direct integration with parallel tools  
+- **e) Audit functions:** Activity logs will be stored (login, edits, profile analysis)  
+- **f) Control functions:** Secure login and role-based access control  
+- **g) Signal handshake protocols:** Not applicable  
+- **h) Quality requirements:** The system should demonstrate stable performance during testing, with response times below 2 seconds and no critical errors under normal academic use  
+- **i) Application criticality:** Not a mission-critical system, but failures may affect recruitment processes  
+- **j) Safety and security considerations:** Data encryption, access control, protection against injections and common attacks  
+- **k) Physical/mental considerations:** Accessible design for users with mild visual or cognitive impairments (large fonts, clear buttons, etc.)

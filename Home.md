@@ -5,5 +5,5 @@ Welcome to the Wiki for **TalentMatch**, a recruitment application enhanced by a
 ### 🔹 Contents
 
 - [Deliverables](./Deliverables)
-- [Meetings](./Meetings)
-- [Class Activities](./ClassActivities)
+
+

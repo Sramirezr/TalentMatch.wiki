@@ -101,6 +101,26 @@ Here the links of the frameworks:
 
 - Boostrap: https://getbootstrap.com/
 
+### 3.5 Functional Requirements (RF)
+
+A continuación se listan los doce requerimientos funcionales priorizados para la primera iteración del proyecto *TalentMatch*.
+
+| ID  | Descripción resumida | Actor principal | Prioridad |
+|-----|----------------------|-----------------|-----------|
+| **RF‑1** | Registro de cuentas (Recruiter y Candidate) | Ambos | Alta |
+| **RF‑2** | Inicio de sesión seguro con validación de credenciales | Ambos | Alta |
+| **RF‑3** | Creación y publicación de ofertas de trabajo | Recruiter | Alta |
+| **RF‑4** | Búsqueda y filtrado de ofertas por palabras clave, ubicación y tipo | Candidate | Alta |
+| **RF‑5** | Aplicar a una oferta y subir CV en PDF/DOCX | Candidate | Alta |
+| **RF‑6** | Análisis automático del CV y cálculo de *match score* mediante IA | Sistema | Media |
+| **RF‑7** | Panel de control del reclutador con lista rankeada de candidatos y métricas | Recruiter | Media |
+| **RF‑8** | Notificaciones (e‑mail / in‑app) a candidatos sobre estado de su aplicación | Ambos | Media |
+| **RF‑9** | Cambio de estado de la aplicación (shortlist, entrevista, descartado, etc.) | Recruiter | Media |
+| **RF‑10** | Seguimiento por el candidato del estado de sus aplicaciones | Candidate | Media |
+| **RF‑11** | Gestión de roles y permisos (Admin) | Admin | Baja |
+| **RF‑12** | Exportación de reportes (CSV/PDF) con métricas de reclutamiento | Recruiter | Baja |
+
+
 
 ## 4. View‑Controller Description
 

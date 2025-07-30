@@ -89,5 +89,54 @@ This section provides supporting information for understanding the requirements 
 
 - Only demo or test data will be used—no real user data will be included in the academic version
 
+## 4. View‑Controller Description
+
+### 4.1 Overview  
+TalentMatch sigue el patrón **Modelo‑Vista‑Controlador (MVC)**.  
+- **Model** → gestiona CVs, ofertas y métricas.  
+- **View** → páginas HTML (Django templates) que muestran formularios y tablas.  
+- **Controller** → vistas Django que reciben peticiones, validan datos y devuelven respuestas.
+
+### 4.2 Principal Views  
+| Vista | URL | Propósito | Actores |  
+|-------|-----|-----------|---------|  
+| HomeView | `/` | Página de inicio, navegación | Cualquier usuario |  
+| JobListView | `/jobs/` | Lista de ofertas | Candidato |  
+| JobDetailView | `/jobs/<id>/` | Detalle de oferta | Candidato |  
+| CandidateCreateView | `/candidates/new/` | Registro de candidato | Candidato |  
+| RecruiterDashboardView | `/dashboard/` | KPIs y filtros IA | Reclutador |
+
+### 4.3 Navigation Flow  
+1. El visitante entra en **Home** → menú superior.  
+2. Selecciona **Jobs** → `JobListView` muestra tarjetas filtrables.  
+3. Hace clic en una oferta → `JobDetailView`.  
+4. Si decide aplicar, pasa al formulario **CandidateCreateView**.  
+5. El reclutador inspecciona el **Dashboard**; los controladores consultan el modelo y devuelven JSON con estadísticas.
+
+### 4.4 Controller–Model Interactions  
+```mermaid
+sequenceDiagram
+    participant View
+    participant Controller
+    participant Model
+    View->>Controller: Petición HTTP
+    Controller->>Model: Consulta/actualiza datos
+    Model-->>Controller: Datos serializados
+Controller-->>View: Renderiza template
+```
+   
+
+
+### 4.5 Rationale  
+Esta arquitectura MVC separa responsabilidades:  
+* **Modelo** contiene la lógica y los datos.  
+* **Vistas** muestran formularios/tablas sin lógica compleja.  
+* **Controladores** validan peticiones y orquestan la respuesta.  
+
+*Esto permite añadir nuevas vistas o ajustar la lógica sin afectar otras capas y facilita las pruebas unitarias.*
+
+
+
+
 
 

@@ -52,3 +52,5 @@ The platform prioritizes accessibility and usability, with clear visual elements
 - **i) Application criticality:** Not a mission-critical system, but failures may affect recruitment processes  
 - **j) Safety and security considerations:** Data encryption, access control, protection against injections and common attacks  
 - **k) Physical/mental considerations:** Accessible design for users with mild visual or cognitive impairments (large fonts, clear buttons, etc.)
+
+## 2. References

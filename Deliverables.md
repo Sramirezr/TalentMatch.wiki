@@ -65,13 +65,13 @@ This section provides supporting information for understanding the requirements 
 
 - Output (Candidate): Application confirmation messages, automated feedback on job fit, and updates about the status of the recruitment process
 
-### 3.2 Supporting or background information
+### 2.2 Supporting or background information
 
 - TalentMatch is designed to optimize recruitment by using artificial intelligence to analyze candidate profiles in a fair, efficient way
 
 - The system will aim to reduce unconscious bias during hiring, supported by AI algorithms
 
-### 3.3 Description of the problems to be solved
+### 2.3 Description of the problems to be solved
 
 - Time-consuming CV review processes with inconsistent criteria
 
@@ -79,7 +79,7 @@ This section provides supporting information for understanding the requirements 
 
 - Difficulty managing applications and tracking progress across multiple open jobs
 
-### 3.4 Special packaging instructions
+### 2.4 Special packaging instructions
 
 - The system is expected to be built using Python and the Django framework
 
@@ -101,7 +101,7 @@ Here the links of the frameworks:
 
 - Boostrap: https://getbootstrap.com/
 
-### 3.5 Functional Requirements (RF)
+### 3.1 Functional Requirements (RF)
 
 A continuación se listan los doce requerimientos funcionales priorizados para la primera iteración del proyecto *TalentMatch*.
 
@@ -168,6 +168,9 @@ Esta arquitectura MVC separa responsabilidades:
 
 *Esto permite añadir nuevas vistas o ajustar la lógica sin afectar otras capas y facilita las pruebas unitarias.*
 
+
+### 4.6 video 
+https://drive.google.com/file/d/1GaYtQB3eanSvLV5oj7P2kmOOGBhSgCpO/view?usp=drivesdk
 
 
 

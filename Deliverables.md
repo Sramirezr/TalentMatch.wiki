@@ -65,3 +65,29 @@ This section provides supporting information for understanding the requirements 
 
 - Output (Candidate): Application confirmation messages, automated feedback on job fit, and updates about the status of the recruitment process
 
+### 3.2 Supporting or background information
+
+- TalentMatch is designed to optimize recruitment by using artificial intelligence to analyze candidate profiles in a fair, efficient way
+
+- The system will aim to reduce unconscious bias during hiring, supported by AI algorithms
+
+### 3.3 Description of the problems to be solved
+
+- Time-consuming CV review processes with inconsistent criteria
+
+- Lack of clear feedback for candidates after applying
+
+- Difficulty managing applications and tracking progress across multiple open jobs
+
+### 3.4 Special packaging instructions
+
+- The system is expected to be built using Python and the Django framework
+
+- SQLite will be used during early stages for easier testing. The system may later be adapted for MySQL if needed
+
+- The platform will integrate the OpenAI API to enable smart CV analysis, profile matching, and automated feedback
+
+- Only demo or test data will be used—no real user data will be included in the academic version
+
+
+

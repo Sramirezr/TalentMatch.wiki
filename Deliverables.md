@@ -57,11 +57,11 @@ The platform prioritizes accessibility and usability, with clear visual elements
 
 This section provides supporting information for understanding the requirements of TalentMatch, including example inputs/outputs, problem context, and expected packaging and delivery details.
 
-## 2.1 Input/output formats
+### 2.1 Input/output formats
 
-- **Input (Candidate): A form to enter personal information (name, email, phone), upload a CV file (PDF or DOCX), and select job preferences such as industry or location
+- Input (Candidate): A form to enter personal information (name, email, phone), upload a CV file (PDF or DOCX), and select job preferences such as     industry or location
 
-- **Output (Recruiter): A list of candidates ranked by an AI-based matching score, with summarized CV details and alerts about possible bias detected by the system
+- Output (Recruiter): A list of candidates ranked by an AI-based matching score, with summarized CV details and alerts about possible bias detected by the system
 
-- **Output (Candidate): Application confirmation messages, automated feedback on job fit, and updates about the status of the recruitment process
+- Output (Candidate): Application confirmation messages, automated feedback on job fit, and updates about the status of the recruitment process
 

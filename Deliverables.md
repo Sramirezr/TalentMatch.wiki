@@ -54,3 +54,14 @@ The platform prioritizes accessibility and usability, with clear visual elements
 - **k) Physical/mental considerations:** Accessible design for users with mild visual or cognitive impairments (large fonts, clear buttons, etc.)
 
 ## 2. References
+
+This section provides supporting information for understanding the requirements of TalentMatch, including example inputs/outputs, problem context, and expected packaging and delivery details.
+
+## Input/output formats
+
+- **Input (Candidate): A form to enter personal information (name, email, phone), upload a CV file (PDF or DOCX), and select job preferences such as industry or location
+
+- **Output (Recruiter): A list of candidates ranked by an AI-based matching score, with summarized CV details and alerts about possible bias detected by the system
+
+- **Output (Candidate): Application confirmation messages, automated feedback on job fit, and updates about the status of the recruitment process
+

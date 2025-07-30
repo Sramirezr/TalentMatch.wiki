@@ -57,7 +57,7 @@ The platform prioritizes accessibility and usability, with clear visual elements
 
 This section provides supporting information for understanding the requirements of TalentMatch, including example inputs/outputs, problem context, and expected packaging and delivery details.
 
-## Input/output formats
+## 2.1 Input/output formats
 
 - **Input (Candidate): A form to enter personal information (name, email, phone), upload a CV file (PDF or DOCX), and select job preferences such as industry or location
 

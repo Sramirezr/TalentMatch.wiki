@@ -85,9 +85,22 @@ This section provides supporting information for understanding the requirements 
 
 - SQLite will be used during early stages for easier testing. The system may later be adapted for MySQL if needed
 
-- The platform will integrate the OpenAI API to enable smart CV analysis, profile matching, and automated feedback
+- The platform will integrate the OpenAI API to enable smart CV analysis, profile matching, and automated feedback, the exact model of ChatGPT is on discusion
 
 - Only demo or test data will be used—no real user data will be included in the academic version
+
+-We going  to use HTML, CSS and Boostrap for the fronted
+
+Here the links of the frameworks:
+
+- Django: https://www.djangoproject.com/
+
+- HTML: https://developer.mozilla.org/en-US/docs/Web/HTML
+
+- CSS: https://developer.mozilla.org/en-US/docs/Web/CSS
+
+- Boostrap: https://getbootstrap.com/
+
 
 ## 4. View‑Controller Description
 

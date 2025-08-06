@@ -103,7 +103,7 @@ Here the links of the frameworks:
 
 ### 3.1 Functional Requirements (RF)
 
-A continuación se listan los doce requerimientos funcionales priorizados para la primera iteración del proyecto *TalentMatch*.
+
 
 | ID  | Descripción resumida | Actor principal | Prioridad |
 |-----|----------------------|-----------------|-----------|

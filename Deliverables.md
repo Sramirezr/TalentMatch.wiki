@@ -157,4 +157,14 @@ sequenceDiagram
     Controller-->>View: Render template
 
 
+### 4.5 Rationale  
+This MVC architecture separates responsibilities:  
+* **Model** contains business logic and data.  
+* **Views** display forms/tables without complex logic.  
+* **Controllers** validate requests and orchestrate responses.  
+
+*This allows adding new views or adjusting logic without affecting other layers and facilitates unit testing.*
+
+### 4.6 Video  
+[Project Demonstration Video](https://drive.google.com/file/d/1GaYtQB3eanSvLV5oj7P2kmOOGBhSgCpO/view?usp=drivesdk)
 

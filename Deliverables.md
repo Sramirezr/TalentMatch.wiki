@@ -6,7 +6,7 @@
 
 ### 1.1 Product Perspective
 
-TalentMatch is a standalone system within the recruitment process, but it can also be integrated with external systems such as job boards, enterprise platforms (ERP/CRM), and human resource management systems (HRM). Its main objective is to optimize recruitment using artificial intelligence to reduce bias in candidate selection.
+TalentMatch is a standalone system within the recruitment process but can also be integrated with external systems such as job boards, enterprise platforms (ERP/CRM), and human resource management systems (HRM). Its main objective is to optimize recruitment using artificial intelligence to reduce bias in candidate selection.
 
 The system includes the following interfaces:
 
@@ -23,7 +23,7 @@ The system includes the following interfaces:
 
 TalentMatch will offer the following core functionalities:
 
-- User registration and authentication (recruiters and candidates)  
+- User registration and authentication (Recruiters and Candidates)  
 - Job posting and management by companies  
 - CV upload and automatic analysis by candidates  
 - Smart evaluation of profiles using AI algorithms  
@@ -34,145 +34,127 @@ TalentMatch will offer the following core functionalities:
 
 TalentMatch users are divided into two main profiles:
 
-- **Recruiters:** HR professionals, admins, or managers with basic technical knowledge to use a web-based system  
-- **Candidates:** Individuals with various education levels and job experience. They are expected to have basic digital skills to upload documents and use a simple interface  
+- **Recruiters:** HR professionals, admins, or managers with basic technical knowledge to use a web-based system.  
+- **Candidates:** Individuals with various education levels and job experience. They are expected to have basic digital skills to upload documents and use a simple interface.  
 
 The platform prioritizes accessibility and usability, with clear visual elements and intuitive navigation.
 
 ### 1.4 Limitations
 
-- **a) Regulatory policies:** The system must comply with data protection laws (e.g., GDPR, Habeas Data)  
-- **b) Hardware limitations:** Not recommended for outdated mobile devices or browsers  
-- **c) Interfaces with other applications:** Initial version does not include automatic integration with external platforms (but it is scalable)  
-- **d) Parallel operation:** No expected direct integration with parallel tools  
-- **e) Audit functions:** Activity logs will be stored (login, edits, profile analysis)  
-- **f) Control functions:** Secure login and role-based access control  
-- **g) Signal handshake protocols:** Not applicable  
-- **h) Quality requirements:** The system should demonstrate stable performance during testing, with response times below 2 seconds and no critical errors under normal academic use  
-- **i) Application criticality:** Not a mission-critical system, but failures may affect recruitment processes  
-- **j) Safety and security considerations:** Data encryption, access control, protection against injections and common attacks  
-- **k) Physical/mental considerations:** Accessible design for users with mild visual or cognitive impairments (large fonts, clear buttons, etc.)
+- **a) Regulatory policies:** The system must comply with data protection laws (e.g., GDPR, Habeas Data).  
+- **b) Hardware limitations:** Not recommended for outdated mobile devices or browsers.  
+- **c) Interfaces with other applications:** Initial version does not include automatic integration with external platforms (but it is scalable).  
+- **d) Parallel operation:** No expected direct integration with parallel tools.  
+- **e) Audit functions:** Activity logs will be stored (login, edits, profile analysis).  
+- **f) Control functions:** Role-based access control.  
+- **g) Signal handshake protocols:** Not applicable.  
+- **h) Quality requirements:** The system should demonstrate stable performance during testing, with response times below 2 seconds and no critical errors under normal academic use.  
+- **i) Application criticality:** Not a mission-critical system, but failures may affect recruitment processes.  
+- **j) Safety and security considerations:** Data encryption, access control, protection against injections and common attacks.  
+- **k) Physical/mental considerations:** Accessible design for users with mild visual or cognitive impairments (large fonts, clear buttons, etc.).
+
+---
 
 ## 2. References
 
 This section provides supporting information for understanding the requirements of TalentMatch, including example inputs/outputs, problem context, and expected packaging and delivery details.
 
-### 2.1 Input/output formats
+### 2.1 Input/Output Formats
 
-- Input (Candidate): A form to enter personal information (name, email, phone), upload a CV file (PDF or DOCX), and select job preferences such as     industry or location
+- **Input (Candidate):** A form to enter personal information (name, email, phone), upload a CV file (PDF or DOCX), and select job preferences such as industry or location.  
+- **Output (Recruiter):** A list of candidates ranked by an AI-based matching score, with summarized CV details and alerts about possible bias detected by the system.  
+- **Output (Candidate):** Application confirmation messages, automated feedback on job fit, and updates about the status of the recruitment process.
 
-- Output (Recruiter): A list of candidates ranked by an AI-based matching score, with summarized CV details and alerts about possible bias detected by the system
+### 2.2 Supporting or Background Information
 
-- Output (Candidate): Application confirmation messages, automated feedback on job fit, and updates about the status of the recruitment process
+- TalentMatch is designed to optimize recruitment by using artificial intelligence to analyze candidate profiles in a fair and efficient way.  
+- The system aims to reduce unconscious bias during hiring, supported by AI algorithms.
 
-### 2.2 Supporting or background information
+### 2.3 Description of the Problems to Be Solved
 
-- TalentMatch is designed to optimize recruitment by using artificial intelligence to analyze candidate profiles in a fair, efficient way
+- Time-consuming CV review processes with inconsistent criteria.  
+- Lack of clear feedback for candidates after applying.  
+- Difficulty managing applications and tracking progress across multiple open jobs.
 
-- The system will aim to reduce unconscious bias during hiring, supported by AI algorithms
+### 2.4 Special Packaging Instructions
 
-### 2.3 Description of the problems to be solved
+- The system is expected to be built using Python and the Django framework.  
+- SQLite will be used during early stages for easier testing. The system may later be adapted for MySQL if needed.  
+- The platform will integrate the OpenAI API to enable smart CV analysis, profile matching, and automated feedback. The exact ChatGPT model is under discussion.  
+- Only demo or test data will be used—no real user data will be included in the academic version.  
+- We are going to use HTML, CSS, and Bootstrap for the frontend.  
 
-- Time-consuming CV review processes with inconsistent criteria
+Here are the framework links:
 
-- Lack of clear feedback for candidates after applying
+- Django: https://www.djangoproject.com/  
+- HTML: https://developer.mozilla.org/en-US/docs/Web/HTML  
+- CSS: https://developer.mozilla.org/en-US/docs/Web/CSS  
+- Bootstrap: https://getbootstrap.com/  
 
-- Difficulty managing applications and tracking progress across multiple open jobs
+---
 
-### 2.4 Special packaging instructions
+## 3.1 Functional Requirements (FR)
 
-- The system is expected to be built using Python and the Django framework
+| ID  | Short Description | Main Actor | Priority |
+|-----|-------------------|------------|----------|
+| **FR-1** | User account registration for Recruiters and Candidates | Both | High |
+| **FR-2** | Job creation and posting with detailed fields (title, description, salary, location) | Recruiter | High |
+| **FR-3** | Advanced search and filtering of job postings by keywords, location, category, and salary range | Candidate | High |
+| **FR-4** | Apply to a job and upload CV in PDF/DOCX | Candidate | High |
+| **FR-5** | Automatic CV parsing and *match score* calculation using AI algorithms | System | High |
+| **FR-6** | Recruiter dashboard displaying ranked list of candidates with key metrics | Recruiter | High |
+| **FR-7** | Real-time notifications (email / in-app) to candidates about application status updates | Both | Medium |
+| **FR-8** | Application status management (shortlist, interview, rejected, hired) | Recruiter | Medium |
+| **FR-9** | Candidate tracking of all submitted applications with status history | Candidate | Medium |
+| **FR-10** | Role and permissions management (Admin) | Admin | Medium |
+| **FR-11** | Export recruitment reports in CSV/PDF format including statistics and KPIs | Recruiter | Medium |
+| **FR-12** | AI-based bias detection in candidate evaluation results | System | Medium |
+| **FR-13** | Multi-language support for the web application (English/Spanish) | System | Low |
+| **FR-14** | Secure password recovery and account reset via email verification | Both | Low |
+| **FR-15** | CV storage and retrieval from cloud database | System | Medium |
+| **FR-16** | Recruiter ability to bookmark or flag candidates for future consideration | Recruiter | Medium |
+| **FR-17** | Candidate ability to update personal profile and replace CV | Candidate | Medium |
+| **FR-18** | Job expiration and automatic removal after deadline | System | Low |
+| **FR-19** | Pagination and infinite scrolling for job listings | Candidate | Low |
+| **FR-20** | Downloadable job description in PDF format | Candidate | Low |
 
-- SQLite will be used during early stages for easier testing. The system may later be adapted for MySQL if needed
+---
 
-- The platform will integrate the OpenAI API to enable smart CV analysis, profile matching, and automated feedback, the exact model of ChatGPT is on discusion
-
-- Only demo or test data will be used—no real user data will be included in the academic version
-
--We going  to use HTML, CSS and Boostrap for the fronted
-
-Here the links of the frameworks:
-
-- Django: https://www.djangoproject.com/
-
-- HTML: https://developer.mozilla.org/en-US/docs/Web/HTML
-
-- CSS: https://developer.mozilla.org/en-US/docs/Web/CSS
-
-- Boostrap: https://getbootstrap.com/
-
-### 3.1 Functional Requirements (RF)
-
-
-
-| ID  | Descripción resumida | Actor principal | Prioridad |
-|-----|----------------------|-----------------|-----------|
-| **RF‑1** | Registro de cuentas (Recruiter y Candidate) | Ambos | Alta |
-| **RF‑2** | Inicio de sesión seguro con validación de credenciales | Ambos | Alta |
-| **RF‑3** | Creación y publicación de ofertas de trabajo | Recruiter | Alta |
-| **RF‑4** | Búsqueda y filtrado de ofertas por palabras clave, ubicación y tipo | Candidate | Alta |
-| **RF‑5** | Aplicar a una oferta y subir CV en PDF/DOCX | Candidate | Alta |
-| **RF‑6** | Análisis automático del CV y cálculo de *match score* mediante IA | Sistema | Media |
-| **RF‑7** | Panel de control del reclutador con lista rankeada de candidatos y métricas | Recruiter | Media |
-| **RF‑8** | Notificaciones (e‑mail / in‑app) a candidatos sobre estado de su aplicación | Ambos | Media |
-| **RF‑9** | Cambio de estado de la aplicación (shortlist, entrevista, descartado, etc.) | Recruiter | Media |
-| **RF‑10** | Seguimiento por el candidato del estado de sus aplicaciones | Candidate | Media |
-| **RF‑11** | Gestión de roles y permisos (Admin) | Admin | Baja |
-| **RF‑12** | Exportación de reportes (CSV/PDF) con métricas de reclutamiento | Recruiter | Baja |
-
-
-
-## 4. View‑Controller Description
+## 4. View–Controller Description
 
 ### 4.1 Overview  
-TalentMatch sigue el patrón **Modelo‑Vista‑Controlador (MVC)**.  
-- **Model** → gestiona CVs, ofertas y métricas.  
-- **View** → páginas HTML (Django templates) que muestran formularios y tablas.  
-- **Controller** → vistas Django que reciben peticiones, validan datos y devuelven respuestas.
+TalentMatch follows the **Model–View–Controller (MVC)** pattern.  
+- **Model** → Manages CVs, job postings, and metrics.  
+- **View** → HTML pages (Django templates) that display forms and tables.  
+- **Controller** → Django views that receive requests, validate data, and return responses.
 
 ### 4.2 Principal Views  
-| Vista | URL | Propósito | Actores |  
-|-------|-----|-----------|---------|  
-| HomeView | `/` | Página de inicio, navegación | Cualquier usuario |  
-| JobListView | `/jobs/` | Lista de ofertas | Candidato |  
-| JobDetailView | `/jobs/<id>/` | Detalle de oferta | Candidato |  
-| CandidateCreateView | `/candidates/new/` | Registro de candidato | Candidato |  
-| RecruiterDashboardView | `/dashboard/` | KPIs y filtros IA | Reclutador |
+| View | URL | Purpose | Actors |  
+|------|-----|---------|--------|  
+| HomeView | `/` | Homepage, navigation | Any user |  
+| JobListView | `/jobs/` | List of job postings | Candidate |  
+| JobDetailView | `/jobs/<id>/` | Job posting details | Candidate |  
+| CandidateCreateView | `/candidates/new/` | Candidate registration | Candidate |  
+| RecruiterDashboardView | `/dashboard/` | KPIs and AI filters | Recruiter |
 
 ### 4.3 Navigation Flow  
-1. El visitante entra en **Home** → menú superior.  
-2. Selecciona **Jobs** → `JobListView` muestra tarjetas filtrables.  
-3. Hace clic en una oferta → `JobDetailView`.  
-4. Si decide aplicar, pasa al formulario **CandidateCreateView**.  
-5. El reclutador inspecciona el **Dashboard**; los controladores consultan el modelo y devuelven JSON con estadísticas.
+1. The visitor enters **Home** → top menu.  
+2. Selects **Jobs** → `JobListView` shows filterable job cards.  
+3. Clicks on a job posting → `JobDetailView`.  
+4. If they decide to apply, they are redirected to the **CandidateCreateView** form.  
+5. The recruiter checks the **Dashboard**; controllers query the model and return JSON with statistics.
 
 ### 4.4 Controller–Model Interactions  
+
 ```mermaid
 sequenceDiagram
     participant View
     participant Controller
     participant Model
-    View->>Controller: Petición HTTP
-    Controller->>Model: Consulta/actualiza datos
-    Model-->>Controller: Datos serializados
-Controller-->>View: Renderiza template
-```
-   
-
-
-### 4.5 Rationale  
-Esta arquitectura MVC separa responsabilidades:  
-* **Modelo** contiene la lógica y los datos.  
-* **Vistas** muestran formularios/tablas sin lógica compleja.  
-* **Controladores** validan peticiones y orquestan la respuesta.  
-
-*Esto permite añadir nuevas vistas o ajustar la lógica sin afectar otras capas y facilita las pruebas unitarias.*
-
-
-### 4.6 video 
-https://drive.google.com/file/d/1GaYtQB3eanSvLV5oj7P2kmOOGBhSgCpO/view?usp=drivesdk
-
-
+    View->>Controller: HTTP request
+    Controller->>Model: Query/update data
+    Model-->>Controller: Serialized data
+    Controller-->>View: Render template
 
 
 

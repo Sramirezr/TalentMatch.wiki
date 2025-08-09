@@ -144,7 +144,7 @@ TalentMatch follows the **Model–View–Controller (MVC)** pattern.
 4. If they decide to apply, they are redirected to the **CandidateCreateView** form.  
 5. The recruiter checks the **Dashboard**; controllers query the model and return JSON with statistics.
 
-### 4.4 Controller–Model Interactions  
+### 4.4 Controller–Model Interactions
 
 ```mermaid
 sequenceDiagram
@@ -156,17 +156,16 @@ sequenceDiagram
     Model-->>Controller: Serialized data
     Controller-->>View: Render template
 
+```
 
-4.5 Rationale
+
+### 4.5 Rationale
 This MVC architecture separates responsibilities:
+* **Model** contains business logic and data.
+* **Views** display forms/tables without complex logic.
+* **Controllers** validate requests and orchestrate responses.
 
-Model contains business logic and data.
+*This allows adding new views or adjusting logic without affecting other layers and facilitates unit testing.*
 
-Views display forms/tables without complex logic.
-
-Controllers validate requests and orchestrate responses.
-
-This allows adding new views or adjusting logic without affecting other layers and facilitates unit testing.
-
-4.6 Video
+### 4.6 Video
 [Project Demonstration Video](https://drive.google.com/file/d/1GaYtQB3eanSvLV5oj7P2kmOOGBhSgCpO/view?usp=drivesdk)

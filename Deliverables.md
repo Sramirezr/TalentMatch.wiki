@@ -170,7 +170,7 @@ This MVC architecture separates responsibilities:
 ### 4.6 Video
 [Project Demonstration Video](https://drive.google.com/file/d/1GaYtQB3eanSvLV5oj7P2kmOOGBhSgCpO/view?usp=drivesdk)
 
-## Elevator Pitch – TalentMatch
+## Elevator Pitch
 
 **¿Y si pudieras encontrar al candidato perfecto en días, no en semanas?**
 

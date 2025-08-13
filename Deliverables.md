@@ -169,3 +169,15 @@ This MVC architecture separates responsibilities:
 
 ### 4.6 Video
 [Project Demonstration Video](https://drive.google.com/file/d/1GaYtQB3eanSvLV5oj7P2kmOOGBhSgCpO/view?usp=drivesdk)
+
+## Elevator Pitch – TalentMatch
+
+**¿Y si pudieras encontrar al candidato perfecto en días, no en semanas?**
+
+Hoy, el **80 % de las empresas** admite haber contratado a la persona equivocada en el último año, con pérdidas de hasta **200 % del salario anual** por cada error. Cubrir una vacante crítica tarda en promedio **44 días**, y revisar los **250 currículums** que recibe cada oferta es lento e ineficiente.
+
+**TalentMatch** resuelve este problema con una plataforma impulsada por **inteligencia artificial** que analiza y filtra hojas de vida en minutos, detecta inconsistencias y prioriza a los candidatos mejor alineados con el perfil, la cultura y los objetivos del negocio.
+
+TalentMatch no solo ahorra tiempo y dinero: convierte cada contratación en una inversión segura.
+
+

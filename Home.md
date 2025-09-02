@@ -5,5 +5,5 @@ Welcome to the Wiki for **TalentMatch**, a recruitment application enhanced by a
 ### 🔹 Contents
 
 - [Deliverables](./Deliverables)
-- [Elevator Pitch](./Elevator Pitch)
+
 

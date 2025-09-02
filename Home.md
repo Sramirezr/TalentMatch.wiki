@@ -6,3 +6,5 @@ Welcome to the Wiki for **TalentMatch**, a recruitment application enhanced by a
 
 - [Deliverables](./Deliverables)  
 - [Elevator Pitch](./Elevator-Pitch)  
+- [Weekly](./Weekly) 
+

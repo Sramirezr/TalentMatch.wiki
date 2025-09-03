@@ -59,7 +59,7 @@ Wireframes of the main views for Sprint 2 requirements:
 
 ### Weekly Meetings
 
-
+- [Weekly](./Weekly)
 ---
 
 ### Sprint Retrospective

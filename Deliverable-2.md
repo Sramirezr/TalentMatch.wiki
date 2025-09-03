@@ -48,6 +48,7 @@ Wireframes of the main views for Sprint 2 requirements:
 - Length: 4–5 minutes.  
 - Structure:  
   1. **Pitch (1 min)** – team members, project name, problem, solution, roadmap.  
+       - [Elevator Pitch](./Elevator-Pitch) 
   2. **Requirements (2 min)** – explain Sprint 2 functionalities implemented.  
   3. **Evidence (2 min)** – live demo of system features.  
 

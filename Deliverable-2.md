@@ -183,7 +183,21 @@ Each screen answers the questions:
 - [Weekly](./Weekly)
 ---
 
-### Sprint Retrospective
+
+### Sprint Retrospective  
+
+- **Continue:**  
+  - Effective communication between team members.  
+  - Clear and descriptive commits.  
+  - Collaborative development in GitHub.  
+
+- **Start:**  
+ 
+  - Conducting code reviews before merging branches.  
+
+- **Stop:**  
+  - Advancing on tasks without documenting progress in the Wiki.  
+  - Overloading one team member with multiple responsibilities.  
 
 
 ---

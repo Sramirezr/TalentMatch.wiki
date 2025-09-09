@@ -68,15 +68,100 @@ Overall, this model ensures that information is well-organized, avoids duplicati
 ---
 
 ## 2. Mockups
-Wireframes of the main views for Sprint 2 requirements:
+## 2. Mockups  
 
+The following wireframes represent the main views of **TalentMatch**, aligned with the requirements addressed in Sprint 2.  
+Each screen answers the questions:  
+- **What?** The main content groups.  
+- **Where?** The structure and organization of information.  
+- **How?** The basic interaction of the user with the interface.  
+
+---
+
+### 2.1 Login / Registration  
+
+**What:**  
+- Form with email, password, and role (Recruiter / Candidate).  
+- Login button and link to registration.  
+
+**Where:**  
+- Centered form fields with the action button below.  
+
+**How:**  
+- The user enters credentials, Django validates them, and redirects to the dashboard.  
+- If the user does not have an account, they can navigate to the registration form.  
+
+---
+
+### 2.2 Job Listings (Candidate View)  
+
+**What:**  
+- List of available jobs (from the `Job` model).  
+- Each card shows title, description, salary, and location.  
+
+**Where:**  
+- Job postings displayed in a grid or list.  
+- "Apply" button on each card.  
+
+**How:**  
+- Candidate clicks on "Apply" → redirected to the application form.  
+
+---
+
+### 2.3 Candidate Application  
+
+**What:**  
+- Form for uploading a CV (PDF/DOCX).  
+- Fields for personal information and job preferences.  
+
+**Where:**  
+- Top section: personal information.  
+- Bottom section: CV upload button.  
+
+**How:**  
+- Candidate uploads their CV, which is stored in the configured Django folder.  
+- Application is saved in the `Application` table.  
+
+---
+
+### 2.4 Recruiter Dashboard  
+
+**What:**  
+- List of candidates who applied to their jobs.  
+- Information includes name, experience, and AI score (future).  
+- Filters by score and date of application.  
+
+**Where:**  
+- Left sidebar: navigation (Dashboard, Jobs, Reports).  
+- Central panel: candidate list in a table format.  
+
+**How:**  
+- Recruiter can update application status (shortlist, interview, rejected).  
+
+---
+
+### 2.5 Job Posting (Recruiter)  
+
+**What:**  
+- Job creation form (`JobCreateView`).  
+- Fields: title, description, salary, location, deadline.  
+
+**Where:**  
+- Form fields displayed vertically.  
+- "Publish" button at the bottom.  
+
+**How:**  
+- When submitted, Django saves the job in the `Job` table.  
+- Job is then displayed in the Candidate job listing page.  
+
+---
 
 
 ---
 
 ## 3. Repository
 
-
+[TalentMatch Repository](https://github.com/Sramirezr/TalentMatch.git)  
 ---
 
 ## 4. Video

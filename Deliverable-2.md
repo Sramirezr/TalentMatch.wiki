@@ -33,7 +33,8 @@ The accounts module concentrates registration, login, and logout; both modules (
 On the left is the template UI that the user navigates through; this UI routes to the backend via urls.py and views.py, which in turn use models, forms, and services.
 This way, we can visualize what components make up the application and who depends on whom, without yet going into servers or deployment.
 
-![Image (1)](https://github.com/user-attachments/assets/7cfd553a-c85b-4233-bf08-9a6e393da46b)
+
+![Image (3)](https://github.com/user-attachments/assets/7590ee2b-bf64-4119-97ca-893a7c6c9bd3)
 
 
 ---

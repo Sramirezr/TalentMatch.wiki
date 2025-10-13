@@ -97,26 +97,26 @@ Here are the framework links:
 
 | ID  | Short Description | Main Actor | Priority |
 |-----|-------------------|------------|----------|
-| **FR-1** | User account registration for Recruiters and Candidates | Both | High |
-| **FR-2** | Job creation and posting with detailed fields (title, description, salary, location) | Recruiter | High |
-| **FR-3** | Advanced search and filtering of job postings by keywords, location, category, and salary range | Candidate | High |
-| **FR-4** | Apply to a job and upload CV in PDF/DOCX | Candidate | High |
-| **FR-5** | Automatic CV parsing and *match score* calculation using AI algorithms | System | High |
-| **FR-6** | Recruiter dashboard displaying ranked list of candidates with key metrics | Recruiter | High |
-| **FR-7** | Real-time notifications (email / in-app) to candidates about application status updates | Both | Medium |
-| **FR-8** | Application status management (shortlist, interview, rejected, hired) | Recruiter | Medium |
-| **FR-9** | Candidate tracking of all submitted applications with status history | Candidate | Medium |
-| **FR-10** | Role and permissions management (Admin) | Admin | Medium |
-| **FR-11** | Export recruitment reports in CSV/PDF format including statistics and KPIs | Recruiter | Medium |
-| **FR-12** | AI-based bias detection in candidate evaluation results | System | Medium |
-| **FR-13** | Multi-language support for the web application (English/Spanish) | System | Low |
-| **FR-14** | Secure password recovery and account reset via email verification | Both | Low |
-| **FR-15** | CV storage and retrieval from cloud database | System | Medium |
-| **FR-16** | Recruiter ability to bookmark or flag candidates for future consideration | Recruiter | Medium |
-| **FR-17** | Candidate ability to update personal profile and replace CV | Candidate | Medium |
-| **FR-18** | Job expiration and automatic removal after deadline | System | Low |
-| **FR-19** | Pagination and infinite scrolling for job listings | Candidate | Low |
-| **FR-20** | Downloadable job description in PDF format | Candidate | Low |
+| **FR-2** | User chooses between Recruiter and Candidate roles on main entry panel | Both | High |
+| **FR-3** | Display a panel with all job offers and their details | Both | High |
+| **FR-4** | Recruiter dashboard to manage and view their profile and actions | Recruiter | High |
+| **FR-5** | Job creation and posting by recruiter with detailed fields (title, description, salary, location) | Recruiter | High |
+| **FR-6** | Recruiter can view history of posted vacancies and received applications | Recruiter | Medium |
+| **FR-7** | Candidate uploads CV (PDF) when applying to a vacancy | Candidate | High |
+| **FR-8** | System analyzes and scores CVs using OpenAI API (AI-powered match) | System | High |
+| **FR-1** | User registration and login for both recruiters and candidates | Both | High |
+| **FR-9** | Advanced search and filtering of job postings by keywords, location, category, and salary range | Candidate | Medium |
+| **FR-10** | Recruiter manages application status (shortlist, interview, rejected, hired) | Recruiter | Medium |
+| **FR-11** | Candidate tracks all submitted applications with status history | Candidate | Medium |
+| **FR-12** | Real-time notifications to both users for application status updates | Both | Medium |
+| **FR-13** | Export recruitment reports (CSV/PDF) with statistics and KPIs | Recruiter | Medium |
+| **FR-14** | CV storage and retrieval from cloud database | System | Medium |
+| **FR-15** | Recruiter can bookmark or flag candidates for future review | Recruiter | Medium |
+| **FR-16** | Candidate can update personal profile and replace CV | Candidate | Medium |
+| **FR-17** | Job expiration and automatic removal after deadline | System | Low |
+| **FR-18** | Pagination and infinite scrolling for job listings | Candidate | Low |
+| **FR-19** | Candidates can download job description in PDF format | Candidate | Low |
+| **FR-20** | Admin role and permissions management | Admin | Low |
 
 ---
 

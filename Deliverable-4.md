@@ -76,7 +76,7 @@ This section summarizes the functional requirements defined at the beginning of 
 | FR-17 | Job expiration after deadline | System | Low | ⚙️ Partial |  
 | FR-18 | Pagination for job listings | Candidate | Low | ⚙️ Partial |  
 | FR-19 | Candidates download job description in PDF | Candidate | Low | ✅ Implemented |  
-| FR-20 | Admin role and permissions management | Admin | Low | ❌ Not implemented |  
+| FR-20 | Admin role and permissions management | Admin | Low | ✅ Implemented |  
 
 ---
 
@@ -157,7 +157,7 @@ Include meetings with Product Owner and follow-up actions.]
 
 ---
 
-## 🧠 6. Sprint Review
+##  6. Sprint Review
 
 **Structure:**  
 1. Pitch presentation by one member.  
@@ -173,7 +173,7 @@ Sprint Review will be conducted during class.
 
 ---
 
-## ✅ 7. Final Product Summary
+##  7. Final Product Summary
 
 TalentMatch has reached a **fully functional MVP phase**, with all core features completed:  
 - User registration and authentication  
@@ -183,8 +183,7 @@ TalentMatch has reached a **fully functional MVP phase**, with all core features
 - Exportable reports and polished UI  
 
 **Pending Features:**  
-- Real-time notifications  
-- Admin role management  
+- Real-time notifications    
 - Cloud storage integration  
 
 ---

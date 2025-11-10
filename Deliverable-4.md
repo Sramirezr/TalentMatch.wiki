@@ -1,6 +1,6 @@
 #  Deliverable 4 – Final Product and Evaluation  
 **Project:** TalentMatch  
-**Course:** ST0251 – Software Architecture  
+**Course:** Proyecto Integrador 1  
 **University:** EAFIT  
 **Team Members:** Samuel Molina | Juan Pablo Padilla | Santiago Ramírez  
 

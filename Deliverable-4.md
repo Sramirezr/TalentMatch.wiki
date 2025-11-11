@@ -19,7 +19,7 @@ The system runs locally using Django’s internal development server (`runserver
 It may later be deployed in a cloud environment with Docker and Gunicorn for production scalability.
 
 **Diagram (Final Version):**  
-*(Insert final deployment diagram image here — e.g., `deployment_v4.png`)*  
+<img width="804" height="556" alt="image" src="https://github.com/user-attachments/assets/25ce4823-25a4-49e9-94db-125ad41080a9" />
 
 ---
 

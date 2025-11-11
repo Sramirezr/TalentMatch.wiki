@@ -14,9 +14,10 @@ This section summarizes the final architecture and design of the TalentMatch MVP
 
 ### **1.1 Deployment Diagram**
 **Description:**  
-The final deployment diagram represents the environment in which TalentMatch operates.  
-The system runs locally using Django’s internal development server (`runserver`), SQLite as the database, and local static templates for rendering.  
-It may later be deployed in a cloud environment with Docker and Gunicorn for production scalability.
+TalentMatch runs in a local development environment using Python and Django.  
+The system executes through Django’s internal development server (`runserver`) and serves static files directly from the `templates/` folder.  
+The database used is SQLite3, which stores user, job, and application data.  
+The source code is managed in GitHub, where each member contributes through commits and branches.
 
 **Diagram (Final Version):**  
 <img width="804" height="556" alt="image" src="https://github.com/user-attachments/assets/25ce4823-25a4-49e9-94db-125ad41080a9" />
@@ -25,8 +26,8 @@ It may later be deployed in a cloud environment with Docker and Gunicorn for pro
 
 ### **1.2 Component Diagram**
 **Description:**  
-The final component diagram defines the main modules of the system and their interactions.  
-It shows dependencies between the backend (Django apps), database, and user interface components.  
+This diagram shows the software architecture, components, and dependencies of the TalentMatch platform.  
+It includes modules for user management, job management, and candidate applications, as well as services for reporting and AI-based analysis.
 
 **Diagram (Final Version):**  
 *(Insert final component diagram image here — e.g., `component_v4.png`)*  
@@ -35,7 +36,8 @@ It shows dependencies between the backend (Django apps), database, and user inte
 
 ### **1.3 Data Model**
 **Description:**  
-This relational data model (RDS) illustrates the structure and relationships of the database entities implemented in Django ORM.  
+The Relational Data Schema (RDS) illustrates the database structure for TalentMatch.  
+It defines relationships between recruiters, candidates, and job postings.
 
 **Diagram (Final Version):**  
 *(Insert final relational data model image here — e.g., `rds_v4.png`)*  

@@ -82,14 +82,7 @@ This section summarizes the functional requirements defined at the beginning of 
 
 ##  3. Usability Evaluation
 
-**Objective:**  
-To evaluate how effectively and intuitively users (recruiters and candidates) can interact with TalentMatch.  
 
-**Test Type:**  
-Cognitive walkthrough and observation during interaction with the MVP.
-
-**Participants:**  
-*(Insert number or description of test users, e.g., “3 volunteer users (1 recruiter, 2 candidates)”)*
   
 **Evaluation Criteria:**  
 | Metric | Description | Result |
@@ -99,14 +92,13 @@ Cognitive walkthrough and observation during interaction with the MVP.
 | Errors | Number and type of user mistakes | *(Add summary)* |
 | Satisfaction | Overall user perception | *(Add simulated feedback summary)* |
 
-**Summary of Findings:**  
-*(Insert 3–5 short points summarizing user observations or simulated results)*
+
 
 ---
 
 ##  4. Video
 
-Agrega el enlace al video, asegurando acceso (YouTube, Vimeo).  
+ 
 
 • All members must appear at some point in the video.  
 • Length of the video: 00:04:00 to 00:05:00 minutes.  
@@ -128,32 +120,18 @@ Agrega el enlace al video, asegurando acceso (YouTube, Vimeo).
 
 ### **5.1. Backlog**
 
-[Include updated requirements with acceptance criteria, status, tasks, and responsible member.]
-
-*(Insert updated backlog link or image here)*  
+https://github.com/users/Sramirezr/projects/1/views/1
 
 ---
 
 ### **5.2. Weekly Meetings**
 
-[Document weekly meetings and answers to:  
-- What did you do last week?  
-- What will you do next week?  
-- Were there any blockers?  
-Include meetings with Product Owner and follow-up actions.]  
-
-*(Insert summary or link to meeting logs)*  
-
+ [Weekly](./Weekly) 
 ---
 
 ### **5.3. Retrospective**
 
-[After the Sprint Review, answer:  
-- What should we continue doing (good practices)?  
-- What should we start doing (process improvements)?  
-- What should we stop doing (bottlenecks or problems)?]  
-
-*(Insert retrospective notes here)*  
+https://github.com/Sramirezr/TalentMatch.git
 
 ---
 

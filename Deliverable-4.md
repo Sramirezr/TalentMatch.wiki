@@ -166,5 +166,3 @@ TalentMatch has reached a **fully functional MVP phase**, with all core features
 
 ---
 
-✅ **This Markdown is ready to paste directly into your GitHub Wiki.**  
-Add your diagrams, screenshots, backlog link, and final video link where marked.

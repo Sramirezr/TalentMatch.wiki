@@ -73,7 +73,7 @@ This section summarizes the functional requirements defined at the beginning of 
 | FR-6 | Recruiter views history of vacancies and applications | Recruiter | Medium | ✅ Implemented |  
 | FR-7 | Candidate uploads CV (PDF) | Candidate | High | ✅ Implemented |  
 | FR-8 | System analyzes CVs using AI-powered match | System | High |  Mock implemented |  
-| FR-9 | Advanced job filtering by keywords, location, and salary | Candidate | Medium | ⚙️ Partial |  
+| FR-9 | Advanced job filtering by keywords, location, and salary | Candidate | Medium |  Partial |  
 | FR-10 | Recruiter manages application status | Recruiter | Medium | ✅ Implemented |  
 | FR-11 | Candidate tracks submitted applications | Candidate | Medium | ✅ Implemented |  
 | FR-12 | Real-time notifications for status updates | Both | Medium | ❌ Pending |  

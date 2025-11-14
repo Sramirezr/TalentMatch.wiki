@@ -49,7 +49,12 @@ It defines relationships between recruiters, candidates, and job postings.
 Below are the final mockups and screenshots of the implemented interface, showing both recruiter and candidate views.  
 
 **Images:**  
-*(Insert screenshots or mockups here — e.g., recruiter dashboard, candidate profile, login screen)*  
+<img width="1742" height="742" alt="image" src="https://github.com/user-attachments/assets/eb38995f-159c-4b68-9d15-0cf47e7216ed" />
+<img width="1743" height="735" alt="image" src="https://github.com/user-attachments/assets/e8412d16-582f-41a0-92c7-2bf18bf321c6" />
+<img width="1750" height="703" alt="image" src="https://github.com/user-attachments/assets/47a2af52-1c6e-482c-8f3e-227d1053d1ec" />
+<img width="1750" height="784" alt="image" src="https://github.com/user-attachments/assets/4f91bd1c-c8fe-4687-9cce-d5dc1ca18e37" />
+
+ 
 
 ---
 

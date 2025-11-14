@@ -39,8 +39,9 @@ It includes modules for user management, job management, and candidate applicati
 The Relational Data Schema (RDS) illustrates the database structure for TalentMatch.  
 It defines relationships between recruiters, candidates, and job postings.
 
-**Diagram (Final Version):**  
-*(Insert final relational data model image here — e.g., `rds_v4.png`)*  
+**Diagram (v2):**  
+<img width="922" height="633" alt="image" src="https://github.com/user-attachments/assets/d9de28d3-1db6-47d4-aa02-3d6545e4ef93" /> 
+
 
 ---
 

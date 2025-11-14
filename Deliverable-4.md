@@ -72,17 +72,17 @@ This section summarizes the functional requirements defined at the beginning of 
 | FR-5 | Job creation and posting by recruiter | Recruiter | High | ✅ Implemented |  
 | FR-6 | Recruiter views history of vacancies and applications | Recruiter | Medium | ✅ Implemented |  
 | FR-7 | Candidate uploads CV (PDF) | Candidate | High | ✅ Implemented |  
-| FR-8 | System analyzes CVs using AI-powered match | System | High | 🧠 Mock implemented |  
+| FR-8 | System analyzes CVs using AI-powered match | System | High |  Mock implemented |  
 | FR-9 | Advanced job filtering by keywords, location, and salary | Candidate | Medium | ⚙️ Partial |  
 | FR-10 | Recruiter manages application status | Recruiter | Medium | ✅ Implemented |  
 | FR-11 | Candidate tracks submitted applications | Candidate | Medium | ✅ Implemented |  
 | FR-12 | Real-time notifications for status updates | Both | Medium | ❌ Pending |  
 | FR-13 | Export recruitment reports (CSV/PDF) | Recruiter | Medium | ✅ Implemented |  
-| FR-14 | CV storage and retrieval from cloud | System | Medium | ⚙️ Partial |  
+| FR-14 | CV storage and retrieval from cloud | System | Medium |  Partial |  
 | FR-15 | Recruiter bookmarks or flags candidates | Recruiter | Medium | ❌ Not implemented |  
 | FR-16 | Candidate updates personal profile and CV | Candidate | Medium | ✅ Implemented |  
-| FR-17 | Job expiration after deadline | System | Low | ⚙️ Partial |  
-| FR-18 | Pagination for job listings | Candidate | Low | ⚙️ Partial |  
+| FR-17 | Job expiration after deadline | System | Low |  Partial |  
+| FR-18 | Pagination for job listings | Candidate | Low |  Partial |  
 | FR-19 | Candidates download job description in PDF | Candidate | Low | ✅ Implemented |  
 | FR-20 | Admin role and permissions management | Admin | Low | ✅ Implemented |  
 

@@ -29,8 +29,8 @@ The source code is managed in GitHub, where each member contributes through comm
 This diagram shows the software architecture, components, and dependencies of the TalentMatch platform.  
 It includes modules for user management, job management, and candidate applications, as well as services for reporting and AI-based analysis.
 
-**Diagram (Final Version):**  
-*(Insert final component diagram image here — e.g., `component_v4.png`)*  
+**Diagram (v2):**  
+<img width="914" height="719" alt="image" src="https://github.com/user-attachments/assets/7d964965-d633-4b99-8201-49df39977bba" />
 
 ---
 

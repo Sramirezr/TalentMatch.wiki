@@ -102,25 +102,6 @@ This section summarizes the functional requirements defined at the beginning of 
 
 
 
----
-
-##  4. Video
-
- 
-
-• All members must appear at some point in the video.  
-• Length of the video: 00:04:00 to 00:05:00 minutes.  
-
-**Video structure:**  
-1. Pitch, presented by ONE of the members (1 minute)  
-   - Team members  
-   - Project name  
-   - Problem  
-   - Solution  
-   - Current status and future goals  
-2. Brief explanation (without reading) of the requirements addressed in this delivery (1 minute).  
-3. Evidence of compliance with planned requirements for this iteration (2 minutes).  
-4. Product Owner and/or potential user feedback (1 minute).  
 
 ---
 

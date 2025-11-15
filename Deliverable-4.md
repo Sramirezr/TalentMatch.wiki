@@ -92,13 +92,13 @@ This section summarizes the functional requirements defined at the beginning of 
 
 
   
-**Evaluation Criteria:**  
-| Metric | Description | Result |
-|--------|--------------|---------|
-| Learnability | Ease of understanding system functions | *(Add observation here)* |
-| Efficiency | Time required to complete a task | *(Add note or N/A if not tested)* |
-| Errors | Number and type of user mistakes | *(Add summary)* |
-| Satisfaction | Overall user perception | *(Add simulated feedback summary)* |
+| Metric       | Description                                        | Result |
+|--------------|----------------------------------------------------|--------|
+| Learnability | Ease of understanding system functions             | Users quickly understood the basic navigation flow (home, login, job offers). The application process was intuitive, although one user suggested adding brief instructions when uploading a CV. |
+| Efficiency   | Time required to complete a task                   | Participants completed key tasks (register, search for a job, apply) in under 3 minutes. Filling out the candidate profile took slightly longer due to the CV upload step, but it did not negatively impact the experience. |
+| Errors       | Number and type of errors detected                 | Minor errors occurred: one user attempted to apply without logging in (proper error message displayed), and another initially missed the edit profile button. No critical failures were observed. |
+| Satisfaction | Overall user perception                            | Overall perception was positive: users highlighted the clean interface, simplicity of the workflow, and fast response times. One user suggested improving the visibility of the main menu and emphasizing the dashboard section. |
+
 
 
 

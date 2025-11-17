@@ -79,7 +79,7 @@ This section summarizes the functional requirements defined at the beginning of 
 | FR-12 | Real-time notifications for status updates | Both | Medium | ❌ Pending |  
 | FR-13 | Export recruitment reports (CSV/PDF) | Recruiter | Medium | ✅ Implemented |  
 | FR-14 | CV storage and retrieval from cloud | System | Medium |  Partial |  
-| FR-15 | Recruiter bookmarks or flags candidates | Recruiter | Medium | ❌ Not implemented |  
+| FR-15 | Recruiter bookmarks or flags candidates | Recruiter | Medium | ✅ Implemented |  
 | FR-16 | Candidate updates personal profile and CV | Candidate | Medium | ✅ Implemented |  
 | FR-17 | Job expiration after deadline | System | Low |  Partial |  
 | FR-18 | Pagination for job listings | Candidate | Low |  Partial |  
